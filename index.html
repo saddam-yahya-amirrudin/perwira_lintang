@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lintang Perwira - Perusahaan Konstruksi Profesional</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Raleway:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <style>
+        /* ============ VARIABLES & RESET ============ */
+        :root {
+            --primary-black: #000000;
+            --secondary-black: #121212;
+            --dark-gray: #1a1a1a;
+            --medium-gray: #2a2a2a;
+            --light-gray: #3a3a3a;
+            --primary-yellow: #FFD700;
+            --secondary-yellow: #FFC400;
+            --accent-yellow: #FFAA00;
+            --bright-yellow: #FFEE00;
+            --light-yellow: #FFF8DC;
+            --white: #FFFFFF;
+            --off-white: #F8F9FA;
+            --shadow-heavy: 0 10px 30px rgba(0, 0, 0, 0.5);
+            --shadow-medium: 0 5px 15px rgba(0, 0, 0, 0.3);
+            --shadow-light: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --transition-slow: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --transition-medium: all 0.3s ease;
+            --transition-fast: all 0.2s ease;
+            --border-radius: 10px;
+            --border-radius-lg: 20px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+        
+        body {
+            font-family: 'Raleway', sans-serif;
+            line-height: 1.8;
+            color: var(--off-white);
+            background-color: var(--primary-black);
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(255, 215, 0, 0.02) 0%, transparent 50%);
+            z-index: -1;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: var(--white);
+        }
+        
+        h1 {
+            font-size: 4rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            background: linear-gradient(90deg, var(--primary-yellow), var(--bright-yellow), var(--accent-yellow));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 5px 15px rgba(255, 215, 0, 0.2);
+        }
+        
+        h2 {
+            font-size: 3rem;
+            position: relative;
+            display: inline-block;
+            margin-bottom: 3rem;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 80px;
+            height: 6px;
+            background: var(--primary-yellow);
+            border-radius: 3px;
+        }
+        
+        h3 {
+            font-size: 1.8rem;
+            color: var(--primary-yellow);
+        }
+        
+        h4 {
+            font-size: 1.5rem;
+            color: var(--white);
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+            color: #cccccc;
+            font-weight: 400;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-padding {
+            padding: 100px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+        
+        .section-title h2 {
+            position: relative;
+            padding-bottom: 20px;
+        }
+        
+        .section-title h2::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background: var(--primary-yellow);
+        }
+        
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 50px;
+            height: 4px;
+            background: var(--primary-yellow);
+        }
+        
+        .highlight {
+            color: var(--primary-yellow);
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-decoration: none;
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-yellow);
+            color: var(--primary-black);
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--bright-yellow);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.6);
+        }
+        
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary-yellow);
+            border: 2px solid var(--primary-yellow);
+        }
+        
+        .btn-secondary:hover {
+            background-color: var(--primary-yellow);
+            color: var(--primary-black);
+            transform: translateY(-5px);
+        }
+        
+        .btn-whatsapp {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background-color: #25D366;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            transition: var(--transition-medium);
+            animation: pulse 2s infinite;
+        }
+        
+        .btn-whatsapp:hover {
+            transform: scale(1.1) rotate(10deg);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.7);
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+        
+        /* ============ HEADER & NAVIGATION ============ */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            padding: 25px 0;
+            z-index: 1000;
+            transition: var(--transition-medium);
+        }
+        
+        header.scrolled {
+            padding: 15px 0;
+            background-color: rgba(0, 0, 0, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid rgba(255, 215, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .logo-icon::before {
+            content: '';
+            position: absolute;
+            width: 150%;
+            height: 150%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transform: rotate(45deg);
+            animation: shine 3s infinite linear;
+        }
+        
+        @keyframes shine {
+            0% { left: -150%; }
+            100% { left: 150%; }
+        }
+        
+        .logo-icon i {
+            font-size: 28px;
+            color: var(--primary-black);
+            z-index: 1;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .logo-text .company-name {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1;
+            letter-spacing: 1px;
+        }
+        
+        .logo-text .company-tagline {
+            font-size: 0.9rem;
+            color: var(--primary-yellow);
+            letter-spacing: 2px;
+            font-weight: 600;
+        }
+        
+        .nav-menu {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-menu li {
+            margin-left: 40px;
+        }
+        
+        .nav-menu a {
+            color: var(--white);
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transition-medium);
+        }
+        
+        .nav-menu a::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary-yellow);
+            transition: var(--transition-medium);
+        }
+        
+        .nav-menu a:hover {
+            color: var(--primary-yellow);
+        }
+        
+        .nav-menu a:hover::before {
+            width: 100%;
+        }
+        
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.8rem;
+            color: var(--primary-yellow);
+        }
+        
+        /* ============ HERO SECTION ============ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: 100px;
+        }
+        
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 30% 70%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 70% 30%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') center center/cover no-repeat;
+            z-index: -1;
+        }
+        
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.7));
+        }
+        
+        .hero-content {
+            max-width: 800px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--primary-yellow);
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .hero-description {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            color: #dddddd;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            margin-top: 40px;
+        }
+        
+        .hero-stats {
+            display: flex;
+            margin-top: 60px;
+            gap: 40px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--primary-yellow);
+            display: block;
+            line-height: 1;
+        }
+        
+        .stat-text {
+            font-size: 1rem;
+            color: var(--white);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        /* ============ ABOUT SECTION ============ */
+        .about {
+            background-color: var(--secondary-black);
+            position: relative;
+        }
+        
+        .about-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .about-img {
+            width: 100%;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-heavy);
+            position: relative;
+            z-index: 1;
+        }
+        
+        .about-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            left: -20px;
+            width: 100%;
+            height: 100%;
+            border: 5px solid var(--primary-yellow);
+            border-radius: var(--border-radius-lg);
+            z-index: 0;
+        }
+        
+        .about-content h3 {
+            margin-bottom: 20px;
+        }
+        
+        .about-features {
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .about-feature {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .about-feature i {
+            color: var(--primary-yellow);
+            font-size: 1.5rem;
+            margin-right: 15px;
+            margin-top: 5px;
+        }
+        
+        /* ============ SERVICES SECTION ============ */
+        .services {
+            background-color: var(--primary-black);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: var(--dark-gray);
+            border-radius: var(--border-radius);
+            padding: 40px 30px;
+            transition: var(--transition-medium);
+            position: relative;
+            overflow: hidden;
+            border: 1px solid transparent;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--primary-yellow);
+            box-shadow: 0 15px 30px rgba(255, 215, 0, 0.1);
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 100%;
+            background-color: var(--primary-yellow);
+            transition: var(--transition-medium);
+        }
+        
+        .service-card:hover::before {
+            width: 100%;
+            opacity: 0.1;
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background-color: rgba(255, 215, 0, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            color: var(--primary-yellow);
+            font-size: 2rem;
+        }
+        
+        .service-card h3 {
+            margin-bottom: 15px;
+        }
+        
+        /* ============ PROJECTS SECTION ============ */
+        .projects {
+            background-color: var(--secondary-black);
+        }
+        
+        .project-filter {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .filter-btn {
+            padding: 10px 25px;
+            background-color: transparent;
+            color: var(--white);
+            border: 1px solid var(--light-gray);
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition-medium);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+        }
+        
+        .filter-btn.active, .filter-btn:hover {
+            background-color: var(--primary-yellow);
+            color: var(--primary-black);
+            border-color: var(--primary-yellow);
+        }
+        
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .project-card {
+            background-color: var(--dark-gray);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            transition: var(--transition-medium);
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+        }
+        
+        .project-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: var(--transition-slow);
+        }
+        
+        .project-card:hover .project-img {
+            transform: scale(1.05);
+        }
+        
+        .project-info {
+            padding: 25px;
+        }
+        
+        .project-category {
+            display: inline-block;
+            padding: 5px 15px;
+            background-color: var(--primary-yellow);
+            color: var(--primary-black);
+            border-radius: 30px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        /* ============ TESTIMONIALS SECTION ============ */
+        .testimonials {
+            background-color: var(--primary-black);
+        }
+        
+        .testimonial-slider {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background-color: var(--dark-gray);
+            border-radius: var(--border-radius);
+            padding: 40px;
+            margin: 0 15px;
+            position: relative;
+            border-left: 5px solid var(--primary-yellow);
+        }
+        
+        .testimonial-text {
+            font-size: 1.1rem;
+            font-style: italic;
+            margin-bottom: 25px;
+            color: #dddddd;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+        }
+        
+        .author-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+            border: 3px solid var(--primary-yellow);
+        }
+        
+        .author-info h4 {
+            margin-bottom: 5px;
+        }
+        
+        .author-info p {
+            margin: 0;
+            color: var(--primary-yellow);
+        }
+        
+        .owl-dots {
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .owl-dot.active span {
+            background-color: var(--primary-yellow) !important;
+        }
+        
+        .owl-dot span {
+            background-color: var(--light-gray) !important;
+        }
+        
+        /* ============ CONTACT SECTION ============ */
+        .contact {
+            background-color: var(--secondary-black);
+            position: relative;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background-color: rgba(255, 215, 0, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            color: var(--primary-yellow);
+            font-size: 1.5rem;
+            flex-shrink: 0;
+        }
+        
+        .social-media {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .social-icon {
+            width: 45px;
+            height: 45px;
+            background-color: var(--dark-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+            transition: var(--transition-medium);
+            text-decoration: none;
+        }
+        
+        .social-icon:hover {
+            background-color: var(--primary-yellow);
+            color: var(--primary-black);
+            transform: translateY(-5px);
+        }
+        
+        .map-container {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-heavy);
+            height: 500px;
+            position: relative;
+        }
+        
+        .map-container iframe {
+            border: 0;
+            width: 100%;
+            height: 100%;
+            filter: grayscale(50%) brightness(0.9) contrast(1.2);
+            transition: all 0.3s ease;
+        }
+        
+        .map-container iframe:hover {
+            filter: grayscale(0%) brightness(1) contrast(1);
+        }
+        
+        .map-placeholder {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--dark-gray), var(--medium-gray));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+        }
+        
+        .map-placeholder i {
+            font-size: 5rem;
+            color: var(--primary-yellow);
+            margin-bottom: 20px;
+        }
+        
+        /* ============ FOOTER ============ */
+        footer {
+            background-color: var(--primary-black);
+            padding: 80px 0 30px;
+            border-top: 1px solid rgba(255, 215, 0, 0.1);
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-logo {
+            margin-bottom: 20px;
+        }
+        
+        .footer-about p {
+            margin-bottom: 20px;
+        }
+        
+        .footer-links h4, .footer-services h4, .footer-contact h4 {
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-links h4::after, .footer-services h4::after, .footer-contact h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-yellow);
+        }
+        
+        .footer-links ul, .footer-services ul {
+            list-style: none;
+        }
+        
+        .footer-links li, .footer-services li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a, .footer-services a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: var(--transition-medium);
+        }
+        
+        .footer-links a:hover, .footer-services a:hover {
+            color: var(--primary-yellow);
+            padding-left: 5px;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+        }
+        
+        .footer-contact i {
+            color: var(--primary-yellow);
+            margin-right: 10px;
+            margin-top: 5px;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            color: #888888;
+            font-size: 0.9rem;
+        }
+        
+        /* ============ RESPONSIVE STYLES ============ */
+        @media (max-width: 1200px) {
+            h1 { font-size: 3.5rem; }
+            h2 { font-size: 2.8rem; }
+        }
+        
+        @media (max-width: 992px) {
+            h1 { font-size: 3rem; }
+            h2 { font-size: 2.5rem; }
+            
+            .about-container,
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-image {
+                order: 2;
+            }
+            
+            .about-content {
+                order: 1;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 300px;
+                height: 100vh;
+                background-color: rgba(0, 0, 0, 0.95);
+                backdrop-filter: blur(10px);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 100px 40px 40px;
+                transition: var(--transition-medium);
+                z-index: 999;
+            }
+            
+            .nav-menu.active {
+                right: 0;
+            }
+            
+            .nav-menu li {
+                margin: 0 0 25px 0;
+            }
+            
+            .hamburger {
+                display: block;
+                z-index: 1000;
+            }
+            
+            .hero-stats {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2.2rem; }
+            
+            .section-padding {
+                padding: 70px 0;
+            }
+            
+            .hero {
+                text-align: center;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                align-items: center;
+                gap: 30px;
+            }
+            
+            .services-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            h1 { font-size: 2.2rem; }
+            h2 { font-size: 1.8rem; }
+            
+            .btn {
+                padding: 12px 25px;
+            }
+            
+            .hero-description {
+                font-size: 1.1rem;
+            }
+            
+            .service-card,
+            .project-card,
+            .testimonial-card {
+                padding: 30px 20px;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        /* ============ ANIMATIONS ============ */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .glow {
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 10px rgba(255, 215, 0, 0.5); }
+            to { box-shadow: 0 0 20px rgba(255, 215, 0, 0.8); }
+        }
+        
+        /* ============ CUSTOM SCROLLBAR ============ */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: var(--secondary-black);
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary-yellow);
+            border-radius: 5px;
+        }
+        
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--secondary-yellow);
+        }
+        
+        /* ============ LOADING ANIMATION ============ */
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: var(--primary-black);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease, visibility 0.5s ease;
+        }
+        
+        .loading-logo {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary-yellow), var(--accent-yellow));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            animation: pulse 1.5s infinite;
+        }
+        
+        .loading-logo i {
+            font-size: 48px;
+            color: var(--primary-black);
+        }
+        
+        .loading-text {
+            font-size: 1.5rem;
+            color: var(--primary-yellow);
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        
+        .progress-bar {
+            width: 200px;
+            height: 4px;
+            background-color: var(--dark-gray);
+            margin-top: 20px;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background-color: var(--primary-yellow);
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+        
+        /* ============ BACK TO TOP BUTTON ============ */
+        .back-to-top {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background-color: var(--dark-gray);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-yellow);
+            font-size: 1.2rem;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition-medium);
+            text-decoration: none;
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .back-to-top.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .back-to-top:hover {
+            background-color: var(--primary-yellow);
+            color: var(--primary-black);
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-logo">
+            <i class="fas fa-building"></i>
+        </div>
+        <div class="loading-text">LINTANG PERWIRA</div>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+    
+    <!-- Header -->
+    <header id="header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-building"></i>
+                </div>
+                <div class="logo-text">
+                    <div class="company-name">LINTANG PERWIRA</div>
+                    <div class="company-tagline">KONSTRUKSI PROFESIONAL</div>
+                </div>
+            </a>
+            
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#projects">Proyek</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Perusahaan Konstruksi Terpercaya</span>
+                <h1>Membangun Masa Depan dengan <span class="highlight">Inovasi</span> dan <span class="highlight">Kualitas</span></h1>
+                <p class="hero-description">LINTANG PERWIRA telah menjadi mitra terpercaya dalam pembangunan infrastruktur selama lebih dari 15 tahun. Dengan komitmen terhadap kualitas, keamanan, dan inovasi, kami telah menyelesaikan ratusan proyek konstruksi skala kecil hingga besar di seluruh Indonesia.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">Lihat Proyek Kami</a>
+                    <a href="#contact" class="btn btn-secondary">Konsultasi Gratis</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="1000">0</span>
+                        <span class="stat-text">Proyek Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="15">0</span>
+                        <span class="stat-text">Tahun Pengalaman</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="30">0</span>
+                        <span class="stat-text">Tim Ahli</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-text">Penghargaan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tentang <span class="highlight">Lintang Perwira</span></h2>
+                <p>Perusahaan konstruksi dengan integritas, inovasi, dan komitmen terhadap kualitas</p>
+            </div>
+            
+            <div class="about-container">
+                <div class="about-content">
+                    <h3>Membangun Kepercayaan Sejak 2008</h3>
+                    <p>LINTANG PERWIRA didirikan pada tahun 2008 dengan visi menjadi perusahaan konstruksi terdepan di Indonesia yang mengedepankan kualitas, keamanan, dan ketepatan waktu dalam setiap proyek yang dikerjakan.</p>
+                    <p>Dengan tim yang terdiri dari profesional berpengalaman dan tenaga ahli bersertifikasi, kami telah berhasil menyelesaikan berbagai proyek konstruksi mulai dari pembangunan gedung perkantoran, perumahan, infrastruktur jalan, hingga fasilitas publik.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-check-circle"></i>
+                            <div>
+                                <h4>Profesional & Berpengalaman</h4>
+                                <p>Tim ahli dengan pengalaman lebih dari 15 tahun di industri konstruksi.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h4>Bersertifikasi & Terlisensi</h4>
+                                <p>Memiliki sertifikasi dan lisensi resmi sebagai kontraktor nasional.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Standar Keamanan Tinggi</h4>
+                                <p>Menerapkan standar keselamatan kerja yang ketat dan modern.</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Tepat Waktu</h4>
+                                <p>Komitmen menyelesaikan proyek sesuai jadwal yang disepakati.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Layanan <span class="highlight">Kami</span></h2>
+                <p>Solusi konstruksi komprehensif untuk berbagai kebutuhan pembangunan</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-hard-hat"></i>
+                    </div>
+                    <h3>Konstruksi Gedung</h3>
+                    <p>Pembangunan gedung perkantoran, apartemen, mall, dan fasilitas komersial dengan desain modern dan struktur yang kokoh.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 15px; padding: 10px 20px;">Selengkapnya</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Perumahan & Kawasan</h3>
+                    <p>Pengembangan perumahan skala kecil hingga kota mandiri dengan konsep green living dan fasilitas terintegrasi.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 15px; padding: 10px 20px;">Selengkapnya</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <h3>Infrastruktur Jalan</h3>
+                    <p>Perencanaan dan pembangunan jalan raya, jalan tol, jembatan, serta infrastruktur pendukung dengan teknologi terkini.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 15px; padding: 10px 20px;">Selengkapnya</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Konstruksi Industri</h3>
+                    <p>Pembangunan pabrik, gudang, dan fasilitas industri dengan spesifikasi teknis yang ketat dan standar keselamatan tinggi.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 15px; padding: 10px 20px;">Selengkapnya</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Renovasi & Perbaikan</h3>
+                    <p>Layanan renovasi struktural, perbaikan bangunan, dan upgrade fasilitas dengan pendekatan yang terukur dan tepat sasaran.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 15px; padding: 10px 20px;">Selengkapnya</a>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <h3>Konsultasi & Desain</h3>
+                    <p>Layanan konsultasi teknis, perencanaan, dan desain konstruksi oleh tim arsitek dan engineer berpengalaman.</p>
+                    <a href="#contact" class="btn btn-secondary" style="margin-top: 15px; padding: 10px 20px;">Selengkapnya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects Section -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Proyek <span class="highlight">Unggulan</span></h2>
+                <p>Bukti nyata keunggulan dan kualitas karya Lintang Perwira</p>
+            </div>
+            
+            <div class="project-filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="Kontruksi">Kontruksi</button>
+                <button class="filter-btn" data-filter="Perumahan">Perumahan</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card fade-in" data-category="Kontruksi">
+                   <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Gedung Perkantoran Mega" class="project-img">
+                   <div class="project-info">
+                        <span class="project-category">Kontruksi</span>
+                        <h3>Gedung Perkantoran Mega</h3>
+                        <p>Pembangunan gedung perkantoran 25 lantai di jantung bisnis Jakarta dengan konsep green building dan teknologi canggih.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in" data-category="Perumahan">
+                    <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1073&q=80" alt="Perumahan Graha Asri" class="project-img">
+                    <div class="project-info">
+                        <span class="project-category">Perumahan</span>
+                        <h3>Kawasan Graha Asri</h3>
+                        <p>Pengembangan perumahan dengan 500 unit rumah dilengkapi fasilitas komersial, taman, dan area rekreasi keluarga.</p>
+                    </div>
+                </div>
+                
+                <div class="project-card fade-in" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Jembatan Pelabuhan" class="project-img">
+                    <div class="project-info">
+                        <span class="project-category">Interior</span>
+                        <h3>Jembatan Pelabuhan</h3>
+                        <p>Pembangunan jembatan sepanjang 800 meter dengan struktur baja tahan korosi untuk akses ke pelabuhan utama.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Testimoni <span class="highlight">Klien</span></h2>
+                <p>Apa kata mereka yang telah bekerja sama dengan Lintang Perwira</p>
+            </div>
+            
+            <div class="testimonial-slider owl-carousel">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Kerja sama dengan Lintang Perwira dalam proyek gedung perkantoran kami sangat memuaskan. Mereka profesional, tepat waktu, dan hasil konstruksinya berkualitas tinggi. Sangat direkomendasikan!"
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmad Wijaya" class="author-img">
+                        <div class="author-info">
+                            <h4>Ahmad Wijaya</h4>
+                            <p>Direktur PT. Makmur Sejahtera</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Tim Lintang Perwira menunjukkan kompetensi tinggi dalam proyek perumahan kami. Mereka tidak hanya membangun rumah, tetapi juga menciptakan komunitas yang nyaman dan harmonis untuk para penghuni."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sari Dewi" class="author-img">
+                        <div class="author-info">
+                            <h4>Sari Dewi</h4>
+                            <p>CEO Graha Asri Development</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        "Sebagai kontraktor untuk proyek jalan tol kami, Lintang Perwira menunjukkan kemampuan teknis yang luar biasa. Mereka menyelesaikan proyek tepat waktu dengan kualitas yang melebihi ekspektasi."
+                    </div>
+                    <div class="testimonial-author">
+                        <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Budi Santoso" class="author-img">
+                        <div class="author-info">
+                            <h4>Budi Santoso</h4>
+                            <p>Direktur Utama Jalan Tol Nusantara</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hubungi <span class="highlight">Kami</span></h2>
+                <p>Kantor pusat Lintang Perwira siap melayani kebutuhan konstruksi Anda</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Alamat Kantor Pusat</h3>
+                            <p>Magnolia Park 9, D2 No. 7, Gading Serpong, Tangerang, Banten</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Telepon & WhatsApp</h3>
+                            <p>+62 878-7618-7979</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>perwiralintang5@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Jam Operasional</h3>
+                            <p>Senin - Jumat: 08:00 - 17:00 WIB<br>Sabtu: 08:00 - 14:00 WIB</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Media Sosial</h3>
+                            <p>Ikuti kami untuk informasi terbaru tentang proyek dan layanan kami</p>
+                            <div class="social-media">
+                                <a href="https://instagram.com" target="_blank" class="social-icon">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://facebook.com" target="_blank" class="social-icon">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- BAGIAN YANG DIUBAH: Google Maps -->
+                <div class="map-container">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.17341647102!2d106.64291407422084!3d-6.232851659238873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69fc6b4d3b9f8d%3A0x38e3e6a81e2e9e7f!2sMagnolia%20Park%209!5e0!3m2!1sid!2sid!4v1710000000000!5m2!1sid!2sid"
+                        width="100%"
+                        height="500"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Lokasi Kantor LINTANG PERWIRA - Magnolia Park 9, Gading Serpong">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <div class="logo-icon" style="width: 50px; height: 50px;">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="logo-text">
+                                <div class="company-name">LINTANG PERWIRA</div>
+                                <div class="company-tagline">KONSTRUKSI PROFESIONAL</div>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Perusahaan konstruksi terpercaya dengan pengalaman lebih dari 15 tahun dalam membangun infrastruktur berkualitas tinggi untuk masa depan yang lebih baik.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#about">Tentang Kami</a></li>
+                        <li><a href="#services">Layanan</a></li>
+                        <li><a href="#projects">Proyek</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Layanan Kami</h4>
+                    <ul>
+                        <li><a href="#services">Konstruksi Gedung</a></li>
+                        <li><a href="#services">Perumahan & Kawasan</a></li>
+                        <li><a href="#services">Infrastruktur Jalan</a></li>
+                        <li><a href="#services">Konstruksi Industri</a></li>
+                        <li><a href="#services">Renovasi & Perbaikan</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Kontak Kami</h4>
+                    <p><i class="fas fa-map-marker-alt"></i>Magnolia Park 9, D2 No. 7</p>
+                    <p><i class="fas fa-phone-alt"></i>+62 878-7618-7979</p>
+                    <p><i class="fas fa-envelope"></i>perwiralintang5@gmail.com</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 LINTANG PERWIRA. Semua Hak Dilindungi. | Dibangun dengan <i class="fas fa-heart" style="color: var(--primary-yellow);"></i> untuk kemajuan infrastruktur Indonesia</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/6287876187979?text=Halo%20Lintang%20Perwira,%20saya%20ingin%20konsultasi%20tentang%20jasa%20konstruksi" target="_blank" class="btn-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+    
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script>
+        // Simulasi loading
+        document.addEventListener('DOMContentLoaded', function() {
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            const progressFill = document.getElementById('progressFill');
+            
+            let progress = 0;
+            const interval = setInterval(() => {
+                progress += Math.random() * 20;
+                if (progress > 100) progress = 100;
+                progressFill.style.width = progress + '%';
+                
+                if (progress === 100) {
+                    clearInterval(interval);
+                    setTimeout(() => {
+                        loadingOverlay.style.opacity = '0';
+                        loadingOverlay.style.visibility = 'hidden';
+                    }, 500);
+                }
+            }, 100);
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            const backToTop = document.getElementById('backToTop');
+            
+            if (window.scrollY > 100) {
+                header.classList.add('scrolled');
+                backToTop.classList.add('active');
+            } else {
+                header.classList.remove('scrolled');
+                backToTop.classList.remove('active');
+            }
+        });
+        
+        // Mobile menu toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        
+        hamburger.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            hamburger.innerHTML = navMenu.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                navMenu.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Counter animation for stats
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-count'));
+            let current = 0;
+            const increment = target / 50;
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    current = target;
+                    clearInterval(timer);
+                }
+                element.textContent = Math.floor(current);
+            }, 30);
+        }
+        
+        // Initialize counters when in viewport
+        const counters = document.querySelectorAll('.stat-number');
+        const observerOptions = {
+            threshold: 0.5
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counter = entry.target;
+                    if (!counter.hasAttribute('data-animated')) {
+                        counter.setAttribute('data-animated', 'true');
+                        animateCounter(counter);
+                    }
+                }
+            });
+        }, observerOptions);
+        
+        counters.forEach(counter => {
+            observer.observe(counter);
+        });
+        
+        // Project filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const projectCards = document.querySelectorAll('.project-card');
+        
+        filterButtons.forEach(button => {
+            button.addEventListener('click', function() {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                this.classList.add('active');
+                
+                const filterValue = this.getAttribute('data-filter');
+                
+                projectCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                        setTimeout(() => {
+                            card.style.opacity = '1';
+                            card.style.transform = 'translateY(0)';
+                        }, 10);
+                    } else {
+                        card.style.opacity = '0';
+                        card.style.transform = 'translateY(20px)';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+        
+        // Testimonials slider
+        $(document).ready(function(){
+            $(".testimonial-slider").owlCarousel({
+                loop: true,
+                margin: 30,
+                nav: false,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 5000,
+                responsive:{
+                    0:{
+                        items:1
+                    },
+                    768:{
+                        items:2
+                    },
+                    1200:{
+                        items:3
+                    }
+                }
+            });
+        });
+        
+        // Fade-in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeObserver = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        });
+        
+        fadeElements.forEach(element => {
+            fadeObserver.observe(element);
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add floating animation to some elements
+        const floatElements = document.querySelectorAll('.service-card, .project-card');
+        floatElements.forEach((element, index) => {
+            element.style.animationDelay = (index * 0.1) + 's';
+        });
+    </script>
+</body>
+</html>
